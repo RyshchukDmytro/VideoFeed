@@ -38,7 +38,7 @@ A high-performance iOS application implementing a TikTok-like vertical video fee
 
 ## Technical Specifications
 
-- **iOS**: 13.0+
+- **iOS**: 17.0+ (Xcode 18.6)
 - **Swift**: 5.0+
 - **Frameworks**: SwiftUI, UIKit, AVFoundation, Combine
 - **Architecture**: MVVM + Service Layer
@@ -52,21 +52,15 @@ A high-performance iOS application implementing a TikTok-like vertical video fee
 3. Build and run on iOS Simulator or device
 
 ## Project Structure
-VideoFeed/
-├── App/
-│ └── VideoFeedApp.swift # Main app entry point
-├── Models/
-│ └── VideoPlaylist.swift # Data models
-├── ViewModels/
-│ └── VideoPlayerViewModel.swift # Business logic
-├── Views/
-│ ├── VideoPlayerCell.swift # UICollectionViewCell
-│ ├── VideoScrollViewController.swift # Main video controller
-│ └── Views.swift # SwiftUI views
-└── Services/
-├── MemoryManagementService.swift # Memory optimization
-├── PlayerCacheService.swift # Player pooling
-└── VideoDataLoader.swift # Network layer
+- VideoFeedApp.swift # Main app entry point
+- VideoPlaylist.swift # Data models
+- VideoPlayerViewModel.swift # Business logic
+- VideoPlayerCell.swift # UICollectionViewCell
+- VideoScrollViewController.swift # Main video controller
+- Views.swift # SwiftUI views
+- MemoryManagementService.swift # Memory optimization
+- PlayerCacheService.swift # Player pooling
+- VideoDataLoader.swift # Network layer
 
 ## Key Features Implementation
 
